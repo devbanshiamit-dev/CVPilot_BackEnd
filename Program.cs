@@ -1,3 +1,4 @@
+
 using CVPilotAPI.AnalysisControll;
 using CVPilotAPI.AnalysisRepository;
 using CVPilotAPI.Middleware;
@@ -12,8 +13,6 @@ using Microsoft.AspNetCore.RateLimiting;
 
 var builder = WebApplication.CreateBuilder(args);
 
-// Add services to the container.
-
 builder.Services.AddControllers();
 builder.Services.AddOpenApi();
 builder.Services.AddSwaggerGen();
@@ -22,7 +21,6 @@ builder.Services.AddHttpClient();
 builder.Services.AddScoped<IResumeAnalyze, ResumeAnalyze>();
 builder.Services.AddScoped<IResumeParserService, TextExtracter>();
 
-// Register repositories
 builder.Services.AddScoped<ISuggestionRepository, SuggestionRepository>();
 builder.Services.AddScoped<IAnalysisRepository, AnalysisRepository>();
 builder.Services.AddScoped<IResumeRepository, ResumeRepository>();
@@ -31,12 +29,17 @@ builder.Services.AddScoped<IUserAnalysisRepository, UserAnalysisRepository>();
 
 builder.Services.AddScoped<ValidateToken>();
 
+builder.Services.AddAuthorization();
+
 builder.Services.AddCors(options =>
 {
     options.AddPolicy("ReactPolicy", policy =>
     {
         policy
-            .WithOrigins("http://localhost:5173")
+            .WithOrigins(
+                "http://localhost:5173"
+            // Add production frontend URL here
+            )
             .AllowAnyHeader()
             .AllowAnyMethod();
     });
@@ -55,8 +58,6 @@ builder.Services.AddRateLimiter(options =>
 });
 
 var app = builder.Build();
-
-app.UseMiddleware<ValidationMiddleware>();
 
 if (app.Environment.IsDevelopment())
 {

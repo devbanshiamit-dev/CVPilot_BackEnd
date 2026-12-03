@@ -1,10 +1,6 @@
-﻿using CVPilotAPI.DTO;
-using CVPilotAPI.Models;
-using CVPilotAPI.ResumeAnalyze;
-using CVPilotAPI.ResumeService;
+﻿using CVPilotAPI.ResumeService;
 using Microsoft.AspNetCore.Mvc;
 using Microsoft.AspNetCore.RateLimiting;
-using System.Text.Json;
 
 namespace CVPilotAPI.Controllers
 {
@@ -37,11 +33,12 @@ namespace CVPilotAPI.Controllers
             var resumeId = await _resumeServices.UploadResumeAsync(file);
             return Ok(new { ResumeId = resumeId });
         }
-        [HttpGet("temp")]
-        public IActionResult Temp()
+        [HttpGet("download")]
+        [EnableRateLimiting("FixedPolicy")]
+        public async Task<IActionResult> DownloadResume(int resumeId)
         {
-            var Claims = User.Claims.Select(c => new { c.Type, c.Value }).ToList();
-            return Ok(new { Message = "Temp endpoint is working.", Claims = Claims });
+            var resume = await _resumeServices.DownloadResumeAsync(resumeId);
+            return Ok(resume);
         }
     }
 }

@@ -67,3 +67,6 @@ publish/
 
 # Temporary ASP.NET files
 aspnet_client/
+
+# Docker
+.dockerignore

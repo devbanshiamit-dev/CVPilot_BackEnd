@@ -15,7 +15,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("CVPilotAPI")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+3bc26d27348a3feb52dbc3a0249381d5412990b6")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+a042bde65cd6ed654ed012dadf8ed3d925eb231f")]
 [assembly: System.Reflection.AssemblyProductAttribute("CVPilotAPI")]
 [assembly: System.Reflection.AssemblyTitleAttribute("CVPilotAPI")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
