@@ -26,7 +26,7 @@ namespace CVPilotAPI.SuggetionRepository
             command.Parameters.Add("@Suggestion", SqlDbType.VarChar,-1).Value = suggestion.Suggestion;
             return await command.ExecuteNonQueryAsync();
         }
-        public async Task<int> CreateProblemAsync(int analysisId, Problem problem)
+        public async Task<int> CreateProblemAsync(int analysisId, AnalysisProblem problem)
         {
             using var connection = new SqlConnection(_connectionString);
             await connection.OpenAsync();
@@ -36,7 +36,7 @@ namespace CVPilotAPI.SuggetionRepository
             using var command = new SqlCommand(query, connection);
 
             command.Parameters.Add("@AnalysisId", SqlDbType.Int).Value = analysisId;
-            command.Parameters.Add("@Problem", SqlDbType.VarChar,-1).Value = problem.problem;
+            command.Parameters.Add("@Problem", SqlDbType.VarChar,-1).Value = problem.Problem;
             return await command.ExecuteNonQueryAsync();
         }
 
@@ -54,7 +54,7 @@ namespace CVPilotAPI.SuggetionRepository
             }
             return null!;
         }
-        public async Task<Problem> GetProblemByAnalysisIdAsync(int analysisId)
+        public async Task<AnalysisProblem> GetProblemByAnalysisIdAsync(int analysisId)
         {
             using var connection = new SqlConnection(_connectionString);
             await connection.OpenAsync();
@@ -80,12 +80,12 @@ namespace CVPilotAPI.SuggetionRepository
             };
             return suggestion;
         }
-        private Problem MapReaderToProblem(SqlDataReader reader)
+        private AnalysisProblem MapReaderToProblem(SqlDataReader reader)
         {
-            return new Problem
+            return new AnalysisProblem
             {
                 AnalysisId = reader.GetInt32(reader.GetOrdinal("AnalysisId")),
-                problem = reader.GetString(reader.GetOrdinal("Problem"))
+                Problem = reader.GetString(reader.GetOrdinal("Problem"))
             };
         }
     }

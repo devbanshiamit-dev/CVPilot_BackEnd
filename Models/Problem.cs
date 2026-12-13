@@ -1,8 +1,9 @@
 ﻿namespace CVPilotAPI.Models
 {
-    public class Problem
+    public class AnalysisProblem
     {
+        public int ProblemId { get; set; }
         public int AnalysisId { get; set; }
-        public string problem { get; set; } = string.Empty;
+        public string Problem { get; set; } = string.Empty;
     }
 }

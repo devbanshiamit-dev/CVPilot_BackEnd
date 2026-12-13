@@ -1,4 +1,3 @@
-
 using CVPilotAPI.AnalysisControll;
 using CVPilotAPI.AnalysisRepository;
 using CVPilotAPI.Middleware;
@@ -20,11 +19,11 @@ builder.Services.AddHttpClient();
 
 builder.Services.AddScoped<IResumeAnalyze, ResumeAnalyze>();
 builder.Services.AddScoped<IResumeParserService, TextExtracter>();
+builder.Services.AddScoped<IResumeService, ResumeService>();
 
 builder.Services.AddScoped<ISuggestionRepository, SuggestionRepository>();
 builder.Services.AddScoped<IAnalysisRepository, AnalysisRepository>();
 builder.Services.AddScoped<IResumeRepository, ResumeRepository>();
-builder.Services.AddScoped<IResumeService, ResumeService>();
 builder.Services.AddScoped<IUserAnalysisRepository, UserAnalysisRepository>();
 
 builder.Services.AddScoped<ValidateToken>();

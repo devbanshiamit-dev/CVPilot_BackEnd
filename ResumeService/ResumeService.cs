@@ -238,10 +238,10 @@ namespace CVPilotAPI.ResumeService
             {
                 await _suggestionRepository.CreateProblemAsync(
                     analysisId,
-                    new Problem
+                    new AnalysisProblem
                     {
                         AnalysisId = analysisId,
-                        problem = problem
+                        Problem = problem
                     });
             }
         }
