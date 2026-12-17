@@ -11,7 +11,12 @@ namespace CVPilotAPI.AnalysisRepository
         public AnalysisRepository(IConfiguration configuration)
         {
             _connectionString = configuration.GetConnectionString("DefaultConnection")
-               ?? throw new InvalidOperationException("Connection string 'DefaultConnection' not found.");
+               ?? throw new InvalidOperationException("Connection string 'DefaultConnection' not found. Set the ConnectionStrings__DefaultConnection environment variable.");
+
+            if (string.Equals(_connectionString, "YOUR_CONNECTION_STRING", StringComparison.OrdinalIgnoreCase))
+            {
+                throw new InvalidOperationException("Connection string 'DefaultConnection' is still a placeholder. Set the ConnectionStrings__DefaultConnection environment variable.");
+            }
         }
 
         public async Task<Analysis?> GetAnalysisByResumeIdAsync(int resumeId)

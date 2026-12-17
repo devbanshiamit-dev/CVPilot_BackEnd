@@ -25,7 +25,6 @@ C:\Users\Lenovo\source\repos\CVPilotAPI\CVPilotAPI\obj\Debug\net10.0\staticwebas
 C:\Users\Lenovo\source\repos\CVPilotAPI\CVPilotAPI\obj\Debug\net10.0\staticwebassets.development.json
 C:\Users\Lenovo\source\repos\CVPilotAPI\CVPilotAPI\obj\Debug\net10.0\staticwebassets.build.endpoints.json
 C:\Users\Lenovo\source\repos\CVPilotAPI\CVPilotAPI\obj\Debug\net10.0\swae.build.ex.cache
-C:\Users\Lenovo\source\repos\CVPilotAPI\CVPilotAPI\obj\Debug\net10.0\staticwebassets.upToDateCheck.txt
 C:\Users\Lenovo\source\repos\CVPilotAPI\CVPilotAPI\obj\Debug\net10.0\CVPilotAPI.csproj.Up2Date
 C:\Users\Lenovo\source\repos\CVPilotAPI\CVPilotAPI\obj\Debug\net10.0\CVPilotAPI.dll
 C:\Users\Lenovo\source\repos\CVPilotAPI\CVPilotAPI\obj\Debug\net10.0\refint\CVPilotAPI.dll
@@ -81,3 +80,16 @@ C:\Users\Lenovo\source\repos\CVPilotAPI\CVPilotAPI\bin\Debug\net10.0\System.Clie
 C:\Users\Lenovo\source\repos\CVPilotAPI\CVPilotAPI\bin\Debug\net10.0\System.IO.Packaging.dll
 C:\Users\Lenovo\source\repos\CVPilotAPI\CVPilotAPI\bin\Debug\net10.0\System.Memory.Data.dll
 C:\Users\Lenovo\source\repos\CVPilotAPI\CVPilotAPI\obj\Debug\net10.0\CVPilotAPI.sourcelink.json
+C:\Users\Lenovo\source\repos\CVPilotAPI\CVPilotAPI\bin\Debug\net10.0\CVPilotAPI.staticwebassets.runtime.json
+C:\Users\Lenovo\source\repos\CVPilotAPI\CVPilotAPI\bin\Debug\net10.0\CVPilotAPI.runtimeconfig.dev.json
+C:\Users\Lenovo\source\repos\CVPilotAPI\CVPilotAPI\obj\Debug\net10.0\HotReload\Microsoft.NET.Sdk.BlazorWeb.HotReload.lib.module.js
+C:\Users\Lenovo\source\repos\CVPilotAPI\CVPilotAPI\obj\Debug\net10.0\HotReload\Microsoft.NET.Sdk.BlazorWeb.HotReload.BrowserTools.js
+C:\Users\Lenovo\source\repos\CVPilotAPI\CVPilotAPI\obj\Debug\net10.0\HotReload\Microsoft.NET.Sdk.BlazorWeb.HotReload.BrowserTools.Config.js
+C:\Users\Lenovo\source\repos\CVPilotAPI\CVPilotAPI\obj\Debug\net10.0\HotReload\browser-tools-key.public.json
+C:\Users\Lenovo\source\repos\CVPilotAPI\CVPilotAPI\obj\Debug\net10.0\HotReload\browser-tools-key.private.json
+C:\Users\Lenovo\source\repos\CVPilotAPI\CVPilotAPI\obj\Debug\net10.0\jsmodules\jsmodules.build.manifest.json
+C:\Users\Lenovo\source\repos\CVPilotAPI\CVPilotAPI\obj\Debug\net10.0\scopedcss\scopedcss.cache
+C:\Users\Lenovo\source\repos\CVPilotAPI\CVPilotAPI\obj\Debug\net10.0\compressed\bx969pwn5k-{0}-30my5vkp5c-30my5vkp5c.gz
+C:\Users\Lenovo\source\repos\CVPilotAPI\CVPilotAPI\obj\Debug\net10.0\compressed\4isbb4rt5y-{0}-rjdcloqhyr-rjdcloqhyr.gz
+C:\Users\Lenovo\source\repos\CVPilotAPI\CVPilotAPI\obj\Debug\net10.0\compressed\ber18nqx7f-{0}-j1ysqm8v3j-j1ysqm8v3j.gz
+C:\Users\Lenovo\source\repos\CVPilotAPI\CVPilotAPI\obj\Debug\net10.0\compressed\cch2eigq6w-{0}-s4lgjzma9z-s4lgjzma9z.gz

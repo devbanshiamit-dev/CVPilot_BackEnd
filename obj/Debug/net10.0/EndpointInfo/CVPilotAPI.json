@@ -59,10 +59,20 @@
         }
       }
     },
-    "/api/Resume/temp": {
+    "/api/Resume/download": {
       "get": {
         "tags": [
           "Resume"
+        ],
+        "parameters": [
+          {
+            "name": "resumeId",
+            "in": "query",
+            "schema": {
+              "type": "integer",
+              "format": "int32"
+            }
+          }
         ],
         "responses": {
           "200": {
@@ -72,7 +82,21 @@
       }
     }
   },
-  "components": { },
+  "components": {
+    "securitySchemes": {
+      "Bearer": {
+        "type": "http",
+        "description": "Enter JWT token",
+        "scheme": "Bearer",
+        "bearerFormat": "JWT"
+      }
+    }
+  },
+  "security": [
+    {
+      "Bearer": [ ]
+    }
+  ],
   "tags": [
     {
       "name": "Resume"

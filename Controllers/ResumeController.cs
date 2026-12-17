@@ -19,10 +19,13 @@ namespace CVPilotAPI.Controllers
         [EnableRateLimiting("FixedPolicy")]
         public async Task<IActionResult> AnalyzeResume(int resumeId)
         {
-            var UserId = int.Parse(User.Claims.FirstOrDefault(c => c.Type == "UserId")?.Value ?? "0");
+            if (!int.TryParse(User.FindFirst("UserId")?.Value, out var userId))
+            {
+                return Unauthorized("Invalid or missing UserId claim.");
+            }
 
-            var analysisResult = 
-                await _resumeServices.AnalysisFileAsync(UserId, resumeId);
+            var analysisResult =
+                await _resumeServices.AnalysisFileAsync(userId, resumeId);
 
             return Ok(analysisResult);
         }
@@ -30,14 +33,25 @@ namespace CVPilotAPI.Controllers
         [EnableRateLimiting("FixedPolicy")]
         public async Task<IActionResult> UploadResume(IFormFile file)
         {
-            var resumeId = await _resumeServices.UploadResumeAsync(file);
+            if (!int.TryParse(User.FindFirst("UserId")?.Value, out var userId))
+            {
+                return Unauthorized("Invalid or missing UserId claim.");
+            }
+
+            var resumeId = await _resumeServices.UploadResumeAsync(file, userId);
+
             return Ok(new { ResumeId = resumeId });
         }
         [HttpGet("download")]
         [EnableRateLimiting("FixedPolicy")]
         public async Task<IActionResult> DownloadResume(int resumeId)
         {
-            var resume = await _resumeServices.DownloadResumeAsync(resumeId);
+            if (!int.TryParse(User.FindFirst("UserId")?.Value, out var userId))
+            {
+                return Unauthorized("Invalid or missing UserId claim.");
+            }
+
+            var resume = await _resumeServices.DownloadResumeAsync(resumeId, userId);
             return Ok(resume);
         }
     }

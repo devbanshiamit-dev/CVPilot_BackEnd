@@ -298,7 +298,7 @@
           }
         }
       },
-      "Microsoft.OpenApi/2.7.5": {
+      "Microsoft.OpenApi/3.11.1": {
         "type": "package",
         "compile": {
           "lib/net8.0/Microsoft.OpenApi.dll": {
@@ -1219,10 +1219,10 @@
         "microsoft.identitymodel.tokens.nuspec"
       ]
     },
-    "Microsoft.OpenApi/2.7.5": {
-      "sha512": "0FA67RSnRM4tcBKqiqVu/HPdZ9+QOKbmeRjxRUGTCjPU4C0bmUhd97Dso7Yild5P7nOV6GxJ2xrK0Kv/O9xp0w==",
+    "Microsoft.OpenApi/3.11.1": {
+      "sha512": "WZL9g2+9NPICW4Es6zjIBj4mmKxAnI8RCru3gAZUliCMZPnuaxRynXq4cXoU+IYvI7kXY4ydSrrJ1R9EEHr+Lw==",
       "type": "package",
-      "path": "microsoft.openapi/2.7.5",
+      "path": "microsoft.openapi/3.11.1",
       "files": [
         ".nupkg.metadata",
         ".signature.p7s",
@@ -1233,7 +1233,7 @@
         "lib/netstandard2.0/Microsoft.OpenApi.dll",
         "lib/netstandard2.0/Microsoft.OpenApi.pdb",
         "lib/netstandard2.0/Microsoft.OpenApi.xml",
-        "microsoft.openapi.2.7.5.nupkg.sha512",
+        "microsoft.openapi.3.11.1.nupkg.sha512",
         "microsoft.openapi.nuspec"
       ]
     },
@@ -1729,6 +1729,7 @@
       "DocumentFormat.OpenXml >= 3.5.1",
       "Microsoft.AspNetCore.OpenApi >= 10.0.11",
       "Microsoft.Data.SqlClient >= 7.0.2",
+      "Microsoft.OpenApi >= 3.11.1",
       "OpenAI >= 2.13.0",
       "PdfPig >= 0.1.16",
       "Swashbuckle.AspNetCore >= 10.2.3",
@@ -1799,6 +1800,10 @@
             "target": "Package",
             "version": "[7.0.2, )"
           },
+          "Microsoft.OpenApi": {
+            "target": "Package",
+            "version": "[3.11.1, )"
+          },
           "OpenAI": {
             "target": "Package",
             "version": "[2.13.0, )"
@@ -1835,7 +1840,7 @@
             "privateAssets": "all"
           }
         },
-        "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\11.0.100/PortableRuntimeIdentifierGraph.json",
+        "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\11.0.101/PortableRuntimeIdentifierGraph.json",
         "packagesToPrune": {
           "Microsoft.AspNetCore": "(,10.0.32767]",
           "Microsoft.AspNetCore.Antiforgery": "(,10.0.32767]",
@@ -2252,5 +2257,17 @@
         }
       }
     }
-  }
+  },
+  "logs": [
+    {
+      "code": "NU1608",
+      "level": "Warning",
+      "warningLevel": 1,
+      "message": "Detected package version outside of dependency constraint: Microsoft.AspNetCore.OpenApi 10.0.11 requires Microsoft.OpenApi (>= 2.7.5 && < 3.0.0) but version Microsoft.OpenApi 3.11.1 was resolved.",
+      "libraryId": "Microsoft.OpenApi",
+      "targetGraphs": [
+        "net10.0"
+      ]
+    }
+  ]
 }

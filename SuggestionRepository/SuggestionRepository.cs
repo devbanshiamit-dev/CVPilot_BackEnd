@@ -11,7 +11,12 @@ namespace CVPilotAPI.SuggetionRepository
         public SuggestionRepository(IConfiguration config)
         {
             _connectionString = config.GetConnectionString("DefaultConnection")
-                ?? throw new InvalidOperationException("Connection string 'DefaultConnection' not found.");
+                ?? throw new InvalidOperationException("Connection string 'DefaultConnection' not found. Set the ConnectionStrings__DefaultConnection environment variable.");
+
+            if (string.Equals(_connectionString, "YOUR_CONNECTION_STRING", StringComparison.OrdinalIgnoreCase))
+            {
+                throw new InvalidOperationException("Connection string 'DefaultConnection' is still a placeholder. Set the ConnectionStrings__DefaultConnection environment variable.");
+            }
         }
         public async Task<int> CreateSuggestionAsync(int analysisId, Suggestions suggestion)
         {

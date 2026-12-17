@@ -17,12 +17,18 @@
   },
   {
     "ContainingType": "CVPilotAPI.Controllers.ResumeController",
-    "Method": "Temp",
-    "RelativePath": "api/Resume/temp",
+    "Method": "DownloadResume",
+    "RelativePath": "api/Resume/download",
     "HttpMethod": "GET",
     "IsController": true,
     "Order": 0,
-    "Parameters": [],
+    "Parameters": [
+      {
+        "Name": "resumeId",
+        "Type": "System.Int32",
+        "IsRequired": false
+      }
+    ],
     "ReturnTypes": []
   },
   {

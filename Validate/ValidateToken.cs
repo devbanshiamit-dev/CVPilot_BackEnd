@@ -54,12 +54,20 @@ namespace CVPilotAPI.Validate
 
                 return principal;
             }
-            catch (SecurityTokenException)
+            catch (SecurityTokenException ex)
             {
+                Console.WriteLine($"JWT Security Error: {ex.GetType().Name}");
+                Console.WriteLine(ex.Message);
                 return null;
             }
-            catch (ArgumentException)
+            catch (ArgumentException ex)
             {
+                Console.WriteLine($"JWT Argument Error: {ex.Message}");
+                return null;
+            }
+            catch (Exception ex)
+            {
+                Console.WriteLine($"JWT Unexpected Error: {ex}");
                 return null;
             }
         }

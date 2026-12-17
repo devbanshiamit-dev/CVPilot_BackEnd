@@ -6,8 +6,8 @@ namespace CVPilotAPI.ResumeService
 {
     public interface IResumeService
     {
-        Task<int> UploadResumeAsync(IFormFile file);
+        Task<int> UploadResumeAsync(IFormFile file, int UserId);
         Task<ResumeAnalysisResponse> AnalysisFileAsync(int UserId, int resumeId);
-        Task<byte[]> DownloadResumeAsync(int resumeId);
+        Task<byte[]> DownloadResumeAsync(int resumeId, int userId);
     }
 }

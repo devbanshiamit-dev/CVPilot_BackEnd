@@ -26,7 +26,8 @@
         "runtime": {
           "lib/net10.0/DocumentFormat.OpenXml.dll": {
             "assemblyVersion": "3.5.1.0",
-            "fileVersion": "3.5.1.0"
+            "fileVersion": "3.5.1.0",
+            "localPath": "DocumentFormat.OpenXml.dll"
           }
         }
       },
@@ -37,7 +38,8 @@
         "runtime": {
           "lib/net10.0/DocumentFormat.OpenXml.Framework.dll": {
             "assemblyVersion": "3.5.1.0",
-            "fileVersion": "3.5.1.0"
+            "fileVersion": "3.5.1.0",
+            "localPath": "DocumentFormat.OpenXml.Framework.dll"
           }
         }
       },
@@ -48,7 +50,8 @@
         "runtime": {
           "lib/net10.0/Microsoft.AspNetCore.OpenApi.dll": {
             "assemblyVersion": "10.0.11.0",
-            "fileVersion": "10.0.1126.37416"
+            "fileVersion": "10.0.1126.37416",
+            "localPath": "Microsoft.AspNetCore.OpenApi.dll"
           }
         }
       },
@@ -56,7 +59,8 @@
         "runtime": {
           "lib/net9.0/Microsoft.Bcl.Cryptography.dll": {
             "assemblyVersion": "9.0.0.13",
-            "fileVersion": "9.0.1326.6317"
+            "fileVersion": "9.0.1326.6317",
+            "localPath": "Microsoft.Bcl.Cryptography.dll"
           }
         }
       },
@@ -74,48 +78,62 @@
         "runtime": {
           "lib/net9.0/Microsoft.Data.SqlClient.dll": {
             "assemblyVersion": "7.0.0.0",
-            "fileVersion": "7.0.2.26175"
+            "fileVersion": "7.0.2.26175",
+            "localPath": "Microsoft.Data.SqlClient.dll"
           }
         },
         "resources": {
           "lib/net9.0/cs/Microsoft.Data.SqlClient.resources.dll": {
-            "locale": "cs"
+            "locale": "cs",
+            "localPath": "cs/Microsoft.Data.SqlClient.resources.dll"
           },
           "lib/net9.0/de/Microsoft.Data.SqlClient.resources.dll": {
-            "locale": "de"
+            "locale": "de",
+            "localPath": "de/Microsoft.Data.SqlClient.resources.dll"
           },
           "lib/net9.0/es/Microsoft.Data.SqlClient.resources.dll": {
-            "locale": "es"
+            "locale": "es",
+            "localPath": "es/Microsoft.Data.SqlClient.resources.dll"
           },
           "lib/net9.0/fr/Microsoft.Data.SqlClient.resources.dll": {
-            "locale": "fr"
+            "locale": "fr",
+            "localPath": "fr/Microsoft.Data.SqlClient.resources.dll"
           },
           "lib/net9.0/it/Microsoft.Data.SqlClient.resources.dll": {
-            "locale": "it"
+            "locale": "it",
+            "localPath": "it/Microsoft.Data.SqlClient.resources.dll"
           },
           "lib/net9.0/ja/Microsoft.Data.SqlClient.resources.dll": {
-            "locale": "ja"
+            "locale": "ja",
+            "localPath": "ja/Microsoft.Data.SqlClient.resources.dll"
           },
           "lib/net9.0/ko/Microsoft.Data.SqlClient.resources.dll": {
-            "locale": "ko"
+            "locale": "ko",
+            "localPath": "ko/Microsoft.Data.SqlClient.resources.dll"
           },
           "lib/net9.0/pl/Microsoft.Data.SqlClient.resources.dll": {
-            "locale": "pl"
+            "locale": "pl",
+            "localPath": "pl/Microsoft.Data.SqlClient.resources.dll"
           },
           "lib/net9.0/pt-BR/Microsoft.Data.SqlClient.resources.dll": {
-            "locale": "pt-BR"
+            "locale": "pt-BR",
+            "localPath": "pt-BR/Microsoft.Data.SqlClient.resources.dll"
           },
           "lib/net9.0/ru/Microsoft.Data.SqlClient.resources.dll": {
-            "locale": "ru"
+            "locale": "ru",
+            "localPath": "ru/Microsoft.Data.SqlClient.resources.dll"
           },
           "lib/net9.0/tr/Microsoft.Data.SqlClient.resources.dll": {
-            "locale": "tr"
+            "locale": "tr",
+            "localPath": "tr/Microsoft.Data.SqlClient.resources.dll"
           },
           "lib/net9.0/zh-Hans/Microsoft.Data.SqlClient.resources.dll": {
-            "locale": "zh-Hans"
+            "locale": "zh-Hans",
+            "localPath": "zh-Hans/Microsoft.Data.SqlClient.resources.dll"
           },
           "lib/net9.0/zh-Hant/Microsoft.Data.SqlClient.resources.dll": {
-            "locale": "zh-Hant"
+            "locale": "zh-Hant",
+            "localPath": "zh-Hant/Microsoft.Data.SqlClient.resources.dll"
           }
         },
         "runtimeTargets": {
@@ -123,13 +141,15 @@
             "rid": "unix",
             "assetType": "runtime",
             "assemblyVersion": "7.0.0.0",
-            "fileVersion": "7.0.2.26175"
+            "fileVersion": "7.0.2.26175",
+            "localPath": "runtimes/unix/lib/net9.0/Microsoft.Data.SqlClient.dll"
           },
           "runtimes/win/lib/net9.0/Microsoft.Data.SqlClient.dll": {
             "rid": "win",
             "assetType": "runtime",
             "assemblyVersion": "7.0.0.0",
-            "fileVersion": "7.0.2.26175"
+            "fileVersion": "7.0.2.26175",
+            "localPath": "runtimes/win/lib/net9.0/Microsoft.Data.SqlClient.dll"
           }
         }
       },
@@ -140,7 +160,8 @@
         "runtime": {
           "lib/netstandard2.0/Microsoft.Data.SqlClient.Extensions.Abstractions.dll": {
             "assemblyVersion": "7.0.0.0",
-            "fileVersion": "7.0.2.26175"
+            "fileVersion": "7.0.2.26175",
+            "localPath": "Microsoft.Data.SqlClient.Extensions.Abstractions.dll"
           }
         }
       },
@@ -148,7 +169,8 @@
         "runtime": {
           "lib/netstandard2.0/Microsoft.Data.SqlClient.Internal.Logging.dll": {
             "assemblyVersion": "7.0.0.0",
-            "fileVersion": "7.0.2.26175"
+            "fileVersion": "7.0.2.26175",
+            "localPath": "Microsoft.Data.SqlClient.Internal.Logging.dll"
           }
         }
       },
@@ -157,17 +179,20 @@
           "runtimes/win-arm64/native/Microsoft.Data.SqlClient.SNI.dll": {
             "rid": "win-arm64",
             "assetType": "native",
-            "fileVersion": "6.2.0.0"
+            "fileVersion": "6.2.0.0",
+            "localPath": "runtimes/win-arm64/native/Microsoft.Data.SqlClient.SNI.dll"
           },
           "runtimes/win-x64/native/Microsoft.Data.SqlClient.SNI.dll": {
             "rid": "win-x64",
             "assetType": "native",
-            "fileVersion": "6.2.0.0"
+            "fileVersion": "6.2.0.0",
+            "localPath": "runtimes/win-x64/native/Microsoft.Data.SqlClient.SNI.dll"
           },
           "runtimes/win-x86/native/Microsoft.Data.SqlClient.SNI.dll": {
             "rid": "win-x86",
             "assetType": "native",
-            "fileVersion": "6.2.0.0"
+            "fileVersion": "6.2.0.0",
+            "localPath": "runtimes/win-x86/native/Microsoft.Data.SqlClient.SNI.dll"
           }
         }
       },
@@ -175,7 +200,8 @@
         "runtime": {
           "lib/net10.0/Microsoft.IdentityModel.Abstractions.dll": {
             "assemblyVersion": "8.16.0.0",
-            "fileVersion": "8.16.0.26043"
+            "fileVersion": "8.16.0.26043",
+            "localPath": "Microsoft.IdentityModel.Abstractions.dll"
           }
         }
       },
@@ -186,7 +212,8 @@
         "runtime": {
           "lib/net10.0/Microsoft.IdentityModel.JsonWebTokens.dll": {
             "assemblyVersion": "8.16.0.0",
-            "fileVersion": "8.16.0.26043"
+            "fileVersion": "8.16.0.26043",
+            "localPath": "Microsoft.IdentityModel.JsonWebTokens.dll"
           }
         }
       },
@@ -197,7 +224,8 @@
         "runtime": {
           "lib/net10.0/Microsoft.IdentityModel.Logging.dll": {
             "assemblyVersion": "8.16.0.0",
-            "fileVersion": "8.16.0.26043"
+            "fileVersion": "8.16.0.26043",
+            "localPath": "Microsoft.IdentityModel.Logging.dll"
           }
         }
       },
@@ -208,7 +236,8 @@
         "runtime": {
           "lib/net10.0/Microsoft.IdentityModel.Protocols.dll": {
             "assemblyVersion": "8.16.0.0",
-            "fileVersion": "8.16.0.26043"
+            "fileVersion": "8.16.0.26043",
+            "localPath": "Microsoft.IdentityModel.Protocols.dll"
           }
         }
       },
@@ -220,7 +249,8 @@
         "runtime": {
           "lib/net10.0/Microsoft.IdentityModel.Protocols.OpenIdConnect.dll": {
             "assemblyVersion": "8.16.0.0",
-            "fileVersion": "8.16.0.26043"
+            "fileVersion": "8.16.0.26043",
+            "localPath": "Microsoft.IdentityModel.Protocols.OpenIdConnect.dll"
           }
         }
       },
@@ -231,7 +261,8 @@
         "runtime": {
           "lib/net10.0/Microsoft.IdentityModel.Tokens.dll": {
             "assemblyVersion": "8.16.0.0",
-            "fileVersion": "8.16.0.26043"
+            "fileVersion": "8.16.0.26043",
+            "localPath": "Microsoft.IdentityModel.Tokens.dll"
           }
         }
       },
@@ -239,7 +270,8 @@
         "runtime": {
           "lib/net8.0/Microsoft.OpenApi.dll": {
             "assemblyVersion": "2.7.5.0",
-            "fileVersion": "2.7.5.0"
+            "fileVersion": "2.7.5.0",
+            "localPath": "Microsoft.OpenApi.dll"
           }
         }
       },
@@ -247,7 +279,8 @@
         "runtime": {
           "lib/netstandard2.0/Microsoft.SqlServer.Server.dll": {
             "assemblyVersion": "1.0.0.0",
-            "fileVersion": "1.0.0.0"
+            "fileVersion": "1.0.0.0",
+            "localPath": "Microsoft.SqlServer.Server.dll"
           }
         }
       },
@@ -258,7 +291,8 @@
         "runtime": {
           "lib/net10.0/OpenAI.dll": {
             "assemblyVersion": "2.13.0.0",
-            "fileVersion": "2.13.0.0"
+            "fileVersion": "2.13.0.0",
+            "localPath": "OpenAI.dll"
           }
         }
       },
@@ -266,31 +300,38 @@
         "runtime": {
           "lib/net9.0/UglyToad.PdfPig.Core.dll": {
             "assemblyVersion": "0.1.16.0",
-            "fileVersion": "0.1.16.0"
+            "fileVersion": "0.1.16.0",
+            "localPath": "UglyToad.PdfPig.Core.dll"
           },
           "lib/net9.0/UglyToad.PdfPig.DocumentLayoutAnalysis.dll": {
             "assemblyVersion": "0.1.16.0",
-            "fileVersion": "0.1.16.0"
+            "fileVersion": "0.1.16.0",
+            "localPath": "UglyToad.PdfPig.DocumentLayoutAnalysis.dll"
           },
           "lib/net9.0/UglyToad.PdfPig.Fonts.dll": {
             "assemblyVersion": "0.1.16.0",
-            "fileVersion": "0.1.16.0"
+            "fileVersion": "0.1.16.0",
+            "localPath": "UglyToad.PdfPig.Fonts.dll"
           },
           "lib/net9.0/UglyToad.PdfPig.Package.dll": {
             "assemblyVersion": "0.1.16.0",
-            "fileVersion": "0.1.16.0"
+            "fileVersion": "0.1.16.0",
+            "localPath": "UglyToad.PdfPig.Package.dll"
           },
           "lib/net9.0/UglyToad.PdfPig.Tokenization.dll": {
             "assemblyVersion": "0.1.16.0",
-            "fileVersion": "0.1.16.0"
+            "fileVersion": "0.1.16.0",
+            "localPath": "UglyToad.PdfPig.Tokenization.dll"
           },
           "lib/net9.0/UglyToad.PdfPig.Tokens.dll": {
             "assemblyVersion": "0.1.16.0",
-            "fileVersion": "0.1.16.0"
+            "fileVersion": "0.1.16.0",
+            "localPath": "UglyToad.PdfPig.Tokens.dll"
           },
           "lib/net9.0/UglyToad.PdfPig.dll": {
             "assemblyVersion": "0.1.16.0",
-            "fileVersion": "0.1.16.0"
+            "fileVersion": "0.1.16.0",
+            "localPath": "UglyToad.PdfPig.dll"
           }
         }
       },
@@ -308,7 +349,8 @@
         "runtime": {
           "lib/net10.0/Swashbuckle.AspNetCore.Swagger.dll": {
             "assemblyVersion": "10.2.3.0",
-            "fileVersion": "10.2.3.2721"
+            "fileVersion": "10.2.3.2721",
+            "localPath": "Swashbuckle.AspNetCore.Swagger.dll"
           }
         }
       },
@@ -319,7 +361,8 @@
         "runtime": {
           "lib/net10.0/Swashbuckle.AspNetCore.SwaggerGen.dll": {
             "assemblyVersion": "10.2.3.0",
-            "fileVersion": "10.2.3.2721"
+            "fileVersion": "10.2.3.2721",
+            "localPath": "Swashbuckle.AspNetCore.SwaggerGen.dll"
           }
         }
       },
@@ -327,7 +370,8 @@
         "runtime": {
           "lib/net10.0/Swashbuckle.AspNetCore.SwaggerUI.dll": {
             "assemblyVersion": "10.2.3.0",
-            "fileVersion": "10.2.3.2721"
+            "fileVersion": "10.2.3.2721",
+            "localPath": "Swashbuckle.AspNetCore.SwaggerUI.dll"
           }
         }
       },
@@ -338,7 +382,8 @@
         "runtime": {
           "lib/net10.0/System.ClientModel.dll": {
             "assemblyVersion": "1.14.0.0",
-            "fileVersion": "1.1400.26.30307"
+            "fileVersion": "1.1400.26.30307",
+            "localPath": "System.ClientModel.dll"
           }
         }
       },
@@ -349,7 +394,8 @@
         "runtime": {
           "lib/net9.0/System.Configuration.ConfigurationManager.dll": {
             "assemblyVersion": "9.0.0.0",
-            "fileVersion": "9.0.1326.6317"
+            "fileVersion": "9.0.1326.6317",
+            "localPath": "System.Configuration.ConfigurationManager.dll"
           }
         }
       },
@@ -361,7 +407,8 @@
         "runtime": {
           "lib/net10.0/System.IdentityModel.Tokens.Jwt.dll": {
             "assemblyVersion": "8.16.0.0",
-            "fileVersion": "8.16.0.26043"
+            "fileVersion": "8.16.0.26043",
+            "localPath": "System.IdentityModel.Tokens.Jwt.dll"
           }
         }
       },
@@ -369,7 +416,8 @@
         "runtime": {
           "lib/net10.0/System.IO.Packaging.dll": {
             "assemblyVersion": "10.0.0.0",
-            "fileVersion": "10.0.225.61305"
+            "fileVersion": "10.0.225.61305",
+            "localPath": "System.IO.Packaging.dll"
           }
         }
       },
@@ -377,7 +425,8 @@
         "runtime": {
           "lib/net10.0/System.Memory.Data.dll": {
             "assemblyVersion": "10.0.0.3",
-            "fileVersion": "10.0.326.7603"
+            "fileVersion": "10.0.326.7603",
+            "localPath": "System.Memory.Data.dll"
           }
         }
       },
@@ -385,7 +434,8 @@
         "runtime": {
           "lib/net9.0/System.Security.Cryptography.ProtectedData.dll": {
             "assemblyVersion": "9.0.0.0",
-            "fileVersion": "9.0.1326.6317"
+            "fileVersion": "9.0.1326.6317",
+            "localPath": "System.Security.Cryptography.ProtectedData.dll"
           }
         }
       }

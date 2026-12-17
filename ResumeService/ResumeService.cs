@@ -36,7 +36,7 @@ namespace CVPilotAPI.ResumeService
 
         // ==================== Upload ====================
 
-        public async Task<int> UploadResumeAsync(IFormFile file)
+        public async Task<int> UploadResumeAsync(IFormFile file, int UserId)
         {
             ValidateFileType(file.FileName);
 
@@ -45,6 +45,7 @@ namespace CVPilotAPI.ResumeService
 
             var resume = new Resumes
             {
+                UserId = UserId,
                 FileName = Path.GetFileName(filePath),
                 FileType = Path.GetExtension(file.FileName).ToLowerInvariant(),
                 FilePath = filePath,
@@ -60,7 +61,7 @@ namespace CVPilotAPI.ResumeService
         {
             await EnsureAnalysisAllowedAsync(UserId);
 
-            var resume = await GetResumeForAnalysisAsync(resumeId);
+            var resume = await GetResumeForAnalysisAsync(resumeId, UserId);
 
             var result = await _resumeAnalysisService
                 .AnalyzeResumeAsync(resume.ExtractedText);
@@ -82,9 +83,9 @@ namespace CVPilotAPI.ResumeService
 
         // ==================== Download ====================
 
-        public async Task<byte[]> DownloadResumeAsync(int resumeId)
+        public async Task<byte[]> DownloadResumeAsync(int resumeId, int userId)
         {
-            var resume = await _resumeRepository.GetResumeByIdAsync(resumeId);
+            var resume = await _resumeRepository.GetResumeByIdAsync(resumeId, userId);
 
             if (resume == null)
             {
@@ -157,10 +158,10 @@ namespace CVPilotAPI.ResumeService
 
         // ==================== Resume Helpers ====================
 
-        private async Task<Resumes> GetResumeForAnalysisAsync(int resumeId)
+        private async Task<Resumes> GetResumeForAnalysisAsync(int resumeId, int userId)
         {
             var resume =
-                await _resumeRepository.GetResumeByIdAsync(resumeId);
+                await _resumeRepository.GetResumeByIdAsync(resumeId, userId);
 
             if (resume == null)
             {

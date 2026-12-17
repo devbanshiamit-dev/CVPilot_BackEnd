@@ -33,6 +33,15 @@ namespace CVPilotAPI.Middleware
                 return;
             }
             var principal = token.ValidateAccessToken(accessToken);
+
+            if (principal != null)
+            {
+                foreach (var claim in principal.Claims)
+                {
+                    Console.WriteLine($"{claim.Type}: {claim.Value}");
+                }
+            }
+
             if (null == principal)
             {
                 context.Response.StatusCode = StatusCodes.Status401Unauthorized;
@@ -41,7 +50,6 @@ namespace CVPilotAPI.Middleware
             }
             else
             {
-                // Set the user principal in the HttpContext
                 context.User = principal;
             }
             await _next(context);
